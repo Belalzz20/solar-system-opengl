@@ -1,80 +1,104 @@
-# Solar System Simulation using OpenGL
+# 3D Solar System Simulation using OpenGL
 
-A real-time 3D solar system simulation developed using C++ and OpenGL. The project visualizes the Sun, eight planets, their orbital paths, and a starfield background.
+A real-time 3D solar system simulation developed using C++ and OpenGL. The project visualizes planetary motion around the Sun, orbital paths, Saturn's rings, and a starfield background, with interactive camera controls.
 
 ## Features
 
-- 3D visualization of the Sun and eight planets.
-- Animated planetary orbits and rotation.
-- Orbital paths for each planet.
+- Real-time 3D solar system visualization.
+- Animated planetary orbits around the Sun.
+- Different planetary sizes and colors.
+- Visible orbital paths.
 - Saturn's ring system.
-- Starfield background with subtle animation.
-- Interactive camera controls for rotation and zoom.
-- Depth testing and 3D rendering using OpenGL.
+- Starfield background.
+- Interactive camera rotation and navigation.
+- Zoom in and zoom out controls.
+- Shader-based graphics rendering.
 
 ## Technologies Used
 
 - C++
 - OpenGL
-- FreeGLUT
+- GLSL
 - GLEW
-- GLM
-- GLSL shaders
+- FreeGLUT
 - Visual Studio
 
-## Project Structure
+## Application Preview
 
-```text
-solar-system-opengl/
-├── Lab4.sln
-├── Lab4.vcxproj
-├── Source.cpp
-├── Sphere.cpp
-├── Sphere.h
-├── InitShader.cpp
-├── vshader.glsl
-├── fshader.glsl
-├── include/
-├── lib/
-├── freeglut.dll
-└── glew32.dll
-```
+### Solar System Overview
 
-## Requirements
+A perspective view of the solar system showing the planets, orbital paths, Saturn's rings, and the surrounding starfield.
 
-- Windows
-- Visual Studio with the Desktop development with C++ workload
-- A compatible OpenGL graphics environment
-- The project dependencies and library files included in the repository
+![Solar System Overview](./solar-system-overview.png)
 
-## Getting Started
+### Top View
 
-1. Download or clone this repository.
-2. Open `Lab4.sln` in Visual Studio.
-3. Select a supported build configuration and platform.
-4. Build the solution.
-5. Run the application from Visual Studio.
+An overhead view of the solar system demonstrating the orbital layout and interactive camera navigation.
 
-If the project fails to build, check the configured include directories, library directories, and required linker dependencies.
+![Solar System Top View](./solar-system-top-view.png)
 
-## Controls
+## Keyboard Controls
 
 | Key | Action |
 |---|---|
-| `A` | Rotate the camera to the left |
-| `D` | Rotate the camera to the right |
-| `W` | Move the camera angle upward |
-| `S` | Move the camera angle downward |
-| `+` | Zoom in |
-| `-` | Zoom out |
-| `Esc` | Exit the application |
+| W | Increase camera elevation |
+| S | Decrease camera elevation |
+| A | Rotate camera left |
+| D | Rotate camera right |
+| + | Zoom in |
+| - | Zoom out |
+| Esc | Exit the application |
 
-## Project Purpose
+## Main Project Files
 
-This project explores fundamental 3D graphics concepts, including geometric transformations, animation, orbital motion, camera navigation, and interactive rendering with OpenGL.
+| File | Description |
+|---|---|
+| `Source.cpp` | Main simulation and rendering logic |
+| `Sphere.cpp` | Sphere geometry implementation |
+| `Sphere.h` | Sphere class declarations |
+| `InitShader.cpp` | Shader initialization |
+| `vshader.glsl` | Vertex shader |
+| `fshader.glsl` | Fragment shader |
+| `Lab4.sln` | Visual Studio solution |
+| `Lab4.vcxproj` | Visual Studio project configuration |
+| `lib/` | Library dependencies |
+| `solar-system-overview.png` | Perspective view screenshot |
+| `solar-system-top-view.png` | Top view screenshot |
 
-## Author
+## Getting Started
 
-**Belal Hesham**
+### Requirements
 
-GitHub: [@Belalzz20](https://github.com/Belalzz20)
+- Windows
+- Visual Studio with the C++ development workload
+- OpenGL
+- GLEW
+- FreeGLUT
+
+### Installation and Execution
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Belalzz20/solar-system-opengl.git
+```
+
+2. Open `Lab4.sln` in Visual Studio.
+3. Configure the required OpenGL library and include paths if necessary.
+4. Build the solution.
+5. Run the application using `Ctrl + F5`.
+
+## Learning Objectives
+
+This project was developed to practice fundamental computer graphics concepts, including:
+
+- 3D graphics rendering.
+- Geometric transformations.
+- Orbital animation.
+- Camera manipulation.
+- Vertex and fragment shaders.
+- Interactive graphics programming using OpenGL.
+
+## Limitations
+
+The simulation is designed as an educational computer graphics project rather than a scientifically accurate astronomical model. Planetary sizes, orbital distances, and movement are simplified for visualization purposes.
